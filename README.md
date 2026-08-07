@@ -40,3 +40,7 @@ A local-first multi-agent workspace for desktop and terminal. Pisper brings para
 ## Working with
 
 `TypeScript` · `Rust` · `Node.js` · `React` · `Tauri` · `Ratatui`
+
+---
+
+<p align="center"><sub>Open source · Local first · Built for focused work</sub></p>
