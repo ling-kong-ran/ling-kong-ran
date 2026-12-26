@@ -1,0 +1,53 @@
+name: Update Profile Bento & Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/generate_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate live dual-theme Bento SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_profile.py dist
+
+      - name: Generate GitHub Contribution Snake (Light & Dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish generated SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Purge jsDelivr edge cache for fresh SVGs
+        run: |
+          for f in banner-light.svg banner-dark.svg stats-light.svg stats-dark.svg \
+                   card-pisper-light.svg card-pisper-dark.svg \
+                   card-assetstudio-light.svg card-assetstudio-dark.svg \
+                   card-mcpharbor-light.svg card-mcpharbor-dark.svg \
+                   card-cczhtalk-light.svg card-cczhtalk-dark.svg \
+                   github-snake.svg github-snake-dark.svg; do
+            curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@output/$f" >/dev/null || true
+          done
