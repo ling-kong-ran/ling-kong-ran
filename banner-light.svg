@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Lkr (@ling-kong-ran) — Local-First AI Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="nameG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="waveG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.16"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.65"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="1.5" y="1.5" width="1197" height="261" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes waveShift { 0% { transform: translateX(0px); } 100% { transform: translateX(-300px); } }
+      .dot-p { animation: pulse 2.2s ease-in-out infinite; }
+      .cur { animation: blink 1s step-end infinite; }
+      .term-float { animation: floatY 5.2s ease-in-out infinite; }
+      .wave-m { animation: waveShift 10s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="264" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="264" fill="url(#dots)"/>
+    <circle cx="220" cy="40" r="240" fill="url(#orb1)">
+      <animate attributeName="cx" values="180;300;180" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="210" r="240" fill="url(#orb2)">
+      <animate attributeName="cx" values="1000;880;1000" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Subtle animated bottom wave ribbon -->
+    <g class="wave-m">
+      <path d="M 0 242 Q 75 228, 150 242 T 300 242 T 450 242 T 600 242 T 750 242 T 900 242 T 1050 242 T 1200 242 T 1350 242 T 1500 242 L 1500 264 L 0 264 Z" fill="url(#waveG)"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="261" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.4"/>
+
+  <!-- Left Editorial Bio -->
+  <g transform="translate(46, 30)">
+    <rect x="0" y="0" width="298" height="27" rx="13.5" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <circle cx="16" cy="13.5" r="4" fill="#10b981" class="dot-p"/>
+    <text x="29" y="17.5" fill="#334155" font-size="11" font-weight="600" letter-spacing="0.7" class="mono">BUILDING LOCAL-FIRST AI TOOLS</text>
+  </g>
+
+  <text x="46" y="114" font-size="48" font-weight="800" fill="url(#nameG)" letter-spacing="-1.1" class="sans">Hi, I'm Lkr</text>
+  <text x="296" y="110" font-size="16" font-weight="500" fill="#64748b" class="mono">@ling-kong-ran</text>
+
+  <text x="48" y="150" font-size="16" font-weight="500" fill="#0f172a" class="sans">Crafting multi-agent workspaces, creative studios &amp; zero-trust GPU infra.</text>
+  <text x="48" y="177" font-size="13.5" fill="#475569" class="sans">专注本地优先的多 Agent 工作台、游戏资产工坊与零信任显卡算力基础设施</text>
+
+  <!-- Crisp Minimal Stack Pills -->
+  <g transform="translate(46, 202)">
+    <rect x="0" y="0" width="94" height="26" rx="7" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="47" y="17" text-anchor="middle" fill="#334155" font-size="11" font-weight="600" class="mono">TypeScript</text>
+
+    <rect x="102" y="0" width="70" height="26" rx="7" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="137" y="17" text-anchor="middle" fill="#334155" font-size="11" font-weight="600" class="mono">Python</text>
+
+    <rect x="180" y="0" width="58" height="26" rx="7" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="209" y="17" text-anchor="middle" fill="#334155" font-size="11" font-weight="600" class="mono">Rust</text>
+
+    <rect x="246" y="0" width="118" height="26" rx="7" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="305" y="17" text-anchor="middle" fill="#334155" font-size="11" font-weight="600" class="mono">React · Three</text>
+
+    <rect x="372" y="0" width="112" height="26" rx="7" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="428" y="17" text-anchor="middle" fill="#334155" font-size="11" font-weight="600" class="mono">Tauri · MCP</text>
+  </g>
+
+  <!-- Right Floating Developer Terminal Card (dark contrast card looks ultra-crisp in both Light & Dark!) -->
+  <g transform="translate(676, 26)">
+    <g class="term-float">
+      <rect x="0" y="0" width="480" height="206" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+      <path d="M 13 0 L 467 0 Q 480 0 480 13 L 480 32 L 0 32 L 0 13 Q 0 0 13 0 Z" fill="#1e293b"/>
+      <circle cx="18" cy="16" r="5" fill="#ef4444"/>
+      <circle cx="34" cy="16" r="5" fill="#f59e0b"/>
+      <circle cx="50" cy="16" r="5" fill="#22c55e"/>
+      <text x="240" y="20" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="600" class="mono">lkr@local-first ~ % cat profile.json</text>
+
+      <text x="20" y="56" fill="#64748b" font-size="12" class="mono">{</text>
+      <text x="36" y="78" font-size="12" class="mono"><tspan fill="#7dd3fc">"focus"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Local-First AI Agents &amp; GPU Tools"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="36" y="102" font-size="12" class="mono"><tspan fill="#7dd3fc">"flagship"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#6ee7b7">["Pisper", "AssetStudio", "MCP Harbor"]</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="36" y="126" font-size="12" class="mono"><tspan fill="#7dd3fc">"impact"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#c4b5fd">"368 stars · 34 forks · 16 repos"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="36" y="150" font-size="12" class="mono"><tspan fill="#7dd3fc">"motto"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#e2e8f0">"Zero cloud lock-in. Ship fast."</tspan></text>
+      <text x="20" y="172" fill="#64748b" font-size="12" class="mono">}</text>
+      <text x="20" y="193" fill="#34d399" font-size="12" font-weight="700" class="mono">❯</text>
+      <rect x="34" y="182" width="7.5" height="13" rx="1.5" fill="#38bdf8" class="cur"/>
+    </g>
+  </g>
+</svg>

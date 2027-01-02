@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="Live GitHub Telemetry">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="1197" height="105" rx="15" fill="#111622" stroke="#21293a" stroke-width="1.4"/>
+
+  <!-- KPI 1: Total Stars -->
+  <text x="34" y="34" fill="#8b98ae" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">TOTAL STARS</text>
+  <text x="34" y="72" font-size="30" font-weight="800" class="sans"><tspan fill="#f1f5f9">368</tspan><tspan dx="8" dy="-3" fill="#f59e0b" font-size="16" font-weight="700" class="mono">★</tspan></text>
+  <line x1="230" y1="22" x2="230" y2="86" stroke="#21293a" stroke-width="1"/>
+
+  <!-- KPI 2: Forks -->
+  <text x="262" y="34" fill="#8b98ae" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">TOTAL FORKS</text>
+  <text x="262" y="72" font-size="30" font-weight="800" class="sans"><tspan fill="#f1f5f9">34</tspan><tspan dx="8" dy="-3" fill="#38bdf8" font-size="11.5" font-weight="700" class="mono">FORKS</tspan></text>
+  <line x1="454" y1="22" x2="454" y2="86" stroke="#21293a" stroke-width="1"/>
+
+  <!-- KPI 3: Original Repos -->
+  <text x="486" y="34" fill="#8b98ae" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">ORIGINAL REPOS</text>
+  <text x="486" y="72" font-size="30" font-weight="800" class="sans"><tspan fill="#f1f5f9">16</tspan><tspan dx="8" dy="-3" fill="#10b981" font-size="11.5" font-weight="700" class="mono">PUBLIC</tspan></text>
+  <line x1="734" y1="22" x2="734" y2="86" stroke="#21293a" stroke-width="1"/>
+
+  <!-- KPI 4: Language Distribution -->
+  <text x="768" y="34" fill="#8b98ae" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">LANGUAGE MIX (AUTO-UPDATED DAILY)</text>
+  <rect x="768" y="46" width="396" height="10" rx="5" fill="#1e293b"/>
+  <rect x="768" y="46" width="184" height="10" rx="5" fill="#38bdf8"/><rect x="954" y="46" width="89" height="10" rx="5" fill="#818cf8"/><rect x="1045" y="46" width="57" height="10" rx="5" fill="#34d399"/><rect x="1104" y="46" width="58" height="10" rx="5" fill="#f59e0b"/>
+  <circle cx="772" cy="76" r="4" fill="#38bdf8"/><text x="781" y="80" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">Python 47%</text><circle cx="864" cy="76" r="4" fill="#818cf8"/><text x="873" y="80" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">TS / JS 23%</text><circle cx="963" cy="76" r="4" fill="#34d399"/><text x="972" y="80" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">C / C++ 15%</text><circle cx="1062" cy="76" r="4" fill="#f59e0b"/><text x="1071" y="80" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">Rust 15%</text>
+</svg>

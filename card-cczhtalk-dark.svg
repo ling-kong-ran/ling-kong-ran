@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 180" width="584" height="180" role="img" aria-label="cc_zh_talk — 2 stars">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151c2c"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+      @keyframes glowPulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.4; } }
+      .p-dot { animation: glowPulse 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="581" height="177" rx="15" fill="url(#cbg)" stroke="#21293a" stroke-width="1.4"/>
+  <!-- Top subtle colored accent bar -->
+  <rect x="22" y="1.5" width="76" height="3" rx="1.5" fill="#2dd4bf"/>
+
+  <!-- Icon Box -->
+  <rect x="22" y="20" width="38" height="38" rx="10" fill="#0a1c20" stroke="#2dd4bf" stroke-opacity="0.38"/>
+  <g transform="translate(31, 29) scale(0.83)" fill="none" stroke="#2dd4bf" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 8l6 6"/><path d="M4 14l6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="M22 22l-5-10-5 10"/><path d="M14 18h6"/>
+  </g>
+
+  <!-- Title & Category -->
+  <text x="72" y="36" fill="#f1f5f9" font-size="17" font-weight="800" letter-spacing="-0.2" class="sans">cc_zh_talk</text>
+  <text x="72" y="53" fill="#2dd4bf" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">CLAUDE MOD</text>
+
+  <!-- Live Star & Fork Badges -->
+  
+  <rect x="498" y="22" width="64" height="24" rx="12" fill="#0a1c20" stroke="#2dd4bf" stroke-opacity="0.4"/>
+  <text x="530" y="38" text-anchor="middle" fill="#2dd4bf" font-size="11.5" font-weight="700" class="mono">★ 2</text>
+
+  <!-- Descriptions -->
+  <text x="22" y="88" fill="#f1f5f9" font-size="13" font-weight="500" class="sans">Native ZH ⇄ EN Claude Code Mod to keep full IQ &amp; save tokens.</text>
+  <text x="22" y="112" fill="#cbd5e1" font-size="12.5" class="sans">双端原生双语 Mod · 防中文推理降智 / 省 Token / 零破坏代码</text>
+
+  <!-- Tags -->
+  <rect x="22" y="136" width="90" height="24" rx="6" fill="#172033" stroke="#26324a"/><text x="67.0" y="152" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">TypeScript</text><rect x="120" y="136" width="125" height="24" rx="6" fill="#172033" stroke="#26324a"/><text x="182.5" y="152" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">Claude Code Mod</text>
+
+  <!-- Subtle Right Arrow Indicator -->
+  <circle cx="556" cy="148" r="4" fill="#2dd4bf" class="p-dot"/>
+</svg>
